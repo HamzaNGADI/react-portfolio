@@ -23,7 +23,7 @@ function ExpFormations() {
 
 const timelineEXP : timelinetype[] = [
     {
-      title: "Doctorant chercheur",
+      title: "Doctorant - Développement logiciel R&D",
     univOrCompany: "Université de Bretagne Occidentale - Labsticc",
     period: "Octobre 2021 - Novembre 2024",
     location: "Brest, France",

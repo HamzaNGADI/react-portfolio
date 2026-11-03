@@ -149,14 +149,14 @@ const publicate: MyDictionaryPublication[] = [{
       urltext:"Accès à l'article"
     
        },
-       {
+     /*  {
         nom: "A Lightweight Leader Election Algorithm for IoT: Cloud Storage Use Case",
         type: "Article",
         logo:articlelogo,
         url : "https://www.researchsquare.com/article/rs-2572235/v1",
         urltext:"Accès à l'article"
       
-         },
+         },*/
 ]
 
 function Projectspub() {
