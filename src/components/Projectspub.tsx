@@ -7,6 +7,7 @@ import webavi from "../assets/webav.jpeg"
 import bnk from "../assets/banklab.jpeg"
 import dt from "../assets/dt.png"
 import ml from "../assets/ml.png"
+import locateitimg from "../assets/locateIT.png"
 
 import PublicationCard from "./PublicationCard" 
 import phdlogo from "../assets/phdLogo.png"
@@ -26,6 +27,16 @@ export type ProjectData = {
 
 
 const data: ProjectData[] = [
+
+  { title: 'Locate IT',   
+         titlee:"Projet d'accessibilité",
+          img: locateitimg, 
+          textc: "Locate IT est un prototype d'application mobile permettant aux personnes en situation de handicap de repérer les lieux accessibles à proximité de leur position actuelle, ou autour d'une adresse souhaitée.",
+          textcc: "Ce prototype intègre également diverses fonctionnalités, telles que la possibilité de paramétrer le rayon de recherche, la sélection des lieux d'intérêt et la personnalisation des critères d'accessibilité, un exemple de signalement d'inaccessibilité, ainsi que l'intégration progressive de nouvelles fonctionnalités.", 
+          textcci: "",
+          lien: 'https://github.com/HamzaNGADI/locate-it.git',
+          titrelien:'Accès au projet' 
+        },
   { title: 'Projets de réseaux de neurones - IA',  
          titlee:'Python - Jupyter Notebook',
           img: ml, 
