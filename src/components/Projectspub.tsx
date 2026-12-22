@@ -32,7 +32,7 @@ const data: ProjectData[] = [
          titlee:"Projet d'accessibilité",
           img: locateitimg, 
           textc: "Locate IT est un prototype d'application mobile permettant aux personnes en situation de handicap de repérer les lieux accessibles à proximité de leur position actuelle, ou autour d'une adresse souhaitée.",
-          textcc: "Ce prototype intègre également diverses fonctionnalités, telles que la possibilité de paramétrer le rayon de recherche, la sélection des lieux d'intérêt et la personnalisation des critères d'accessibilité. Il propose également un exemple de signalement d'inaccessibilité et prévoit l'amélioration continue du prototype ainsi que l'intégration progressive de nouvelles fonctionnalités.", 
+          textcc: "Ce prototype intègre également diverses fonctionnalités, telles que la possibilité de paramétrer le rayon de recherche, la sélection des lieux d'intérêt et la personnalisation des critères d'accessibilité. Il propose également un exemple de signalement d'inaccessibilité et prévoit l'amélioration continue du prototype, ainsi que l'intégration progressive de nouvelles fonctionnalités.", 
           textcci: "",
           lien: 'https://github.com/HamzaNGADI/locate-it.git',
           titrelien:'Accès au projet' 
